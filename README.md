@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./terminal.svg" width="100%" alt="Terminal: UBEY Solutions builds AI software for e-commerce. DRPX finds winning products and dresses the Shopify page before it ships, in 17 languages. UBEY Studio: specialist AI agents plan, write, test and review every change. Gate: unit tests, mutation tests, visual check, protected deploy.">
+</p>
+
 # UBEY Solutions
 
 We build AI software for e-commerce sellers.
